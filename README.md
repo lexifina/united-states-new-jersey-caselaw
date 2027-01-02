@@ -53,11 +53,11 @@ New Jersey's courts: until 15 September 1948 the Court of Errors and Appeals was
 123 files here are the same decision as another file here, and are now listed in `decision-relations.tsv` as `same-decision-as` the file kept: one decision printed in two reporters (an official and a regional reporter, such as 604 Pa. 242 and 985 A.2d 955), each a CAP case with its own CAP id (118), or two CAP records of one case under one citation (5). Both files are kept; the kept file is the one other rows already keep, else the official reporter's, else the earlier added; decision-index.tsv now gives the other file's citations, docket and CAP id to the kept file. A pair is matched by the same day decided, a citation, docket or name in common, and the same opinion text (head matter left out): similarity of at least 0.8 over the first 4,000 characters, or one text inside the other; orders shorter than 300 characters only with the same docket on both, and never where both give dockets with no number in common.
 
 ## Rulings added on 2 January 2027
-10,970 rulings since 2000 that CAP does not hold, up to 2026-12-17: Supreme Court of New Jersey. Each is one file and one commit, dated the day decided, after the
-earlier history. The repository now holds 83,561 decisions.
+11,126 rulings since 2000 that CAP does not hold, up to 2026-12-17: Supreme Court of New Jersey. Each is one file and one commit, dated the day decided, after the
+earlier history. The repository now holds 83,717 decisions.
 
-- 10,969 from CourtListener bulk data of 31 December 2026 (Free Law Project), free of known copyright restrictions
-- 1 from US-LegalKit, Hugging Face, https://huggingface.co/datasets/HFforLegal/case-law (CC BY 4.0)
+- 11,124 from CourtListener bulk data of 31 December 2026 (Free Law Project), free of known copyright restrictions
+- 2 from US-LegalKit, Hugging Face, https://huggingface.co/datasets/HFforLegal/case-law (CC BY 4.0)
 
 - `source` and `source_url` in the front matter say where each text comes from. The texts are unchanged, apart from line ends.
 - `precedential_status` is CourtListener's. Many of these are short orders or unpublished rulings, so look at it before you cite one.
